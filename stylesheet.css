@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+    background-image: url(../images/bg-desktop.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-color: hsl(257, 40%, 49%);
+}
+
+.wrapper {
+    max-inline-size: 1150px;
+    margin-inline: auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+p {
+    font-family: "Open Sans", sans-serif;
+    color: rgb(232, 229, 229);
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+button {
+    border-radius: 25px;
+    padding: 12px 55px;
+    color: hsl(257, 40%, 49%);
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+button:hover {
+    color: white;
+    background-color: hsl(300, 69%, 71%);
+}
+
+.two-column-layout {
+    display: flex;
+    gap: 50px;
+    padding-right: 20px;
+}
+
+@media (width < 950px) {
+    .two-column-layout {
+        flex-direction: column;
+        text-align: center;
+        gap: 0px;
+    }
+    body {
+        background-image: url(../images/bg-mobile.svg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        background-color: hsl(257, 40%, 49%);
+    }
+}
+
+.column-text {
+    max-width: 100%;
+}
+
+.social-icons{
+    border-radius: 50%;
+    fill: transparent; 
+    stroke: #333;       
+    stroke-width: 3px;  
+}
+.icon {
+    width: 32px;
+    fill:white;
+}
+
+.icon:hover {
+    fill: hsl(312, 86%, 55%);
+}
+
+.attribution {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    margin-top: 30px;
+}
+
+main {
+    margin-top: 100px;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
